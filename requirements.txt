@@ -1,0 +1,2 @@
+# Core dependencies
+pytest>=8.2.0
